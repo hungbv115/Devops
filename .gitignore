@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+
+# Bí mật không thuộc kho ghi chú
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+kubeconfig
+*kubeconfig*
+credentials*
+secrets/
